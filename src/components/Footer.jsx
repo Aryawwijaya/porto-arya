@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Mail, Linkedin, Github, Instagram } from 'lucide-react';
+import { Mail, Linkedin, Github } from 'lucide-react';
 import TiltCard from './TiltCard';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -71,11 +71,7 @@ const Footer = () => {
                             <Github size={24} />
                         </a>
                     </TiltCard>
-                    <TiltCard>
-                        <a href="https://instagram.com/aryawwijaya" target="_blank" rel="noopener noreferrer" style={styles.link} aria-label="Instagram">
-                            <Instagram size={24} />
-                        </a>
-                    </TiltCard>
+
                 </div>
 
                 <div className="footer-copyright" style={styles.copyright}>
