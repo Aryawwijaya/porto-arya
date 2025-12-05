@@ -25,8 +25,8 @@ const projectsData = [
         tech: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
         icon: <Fish size={48} color="#0ea5e9" />,
         color: '#0c4a6e', // Dark sky blue bg
-        detailsLink: '#',
-        codeLink: '#',
+        detailsLink: 'https://drive.google.com/file/d/1ut19aqyUY9Jw3j9PNBrOynFfQJLNEIHY/view?usp=sharing',
+        codeLink: null,
     },
     {
         title: 'Company Profile - Taman Selini',
@@ -36,7 +36,7 @@ const projectsData = [
         icon: <Building2 size={48} color="#60a5fa" />,
         color: '#1e3a8a', // Dark blue bg
         detailsLink: 'https://tamanselinibali.com',
-        codeLink: 'https://github.com/Aryawwijaya/Taman_Selini_-CompanyProfile-',
+        codeLink: null,
     },
     {
         title: 'Kemendikbud Literacy Campaign',
@@ -45,8 +45,8 @@ const projectsData = [
         tech: ['Excel', 'Google Sheets', 'Data Entry'],
         icon: <FileSpreadsheet size={48} color="#34d399" />,
         color: '#064e3b', // Dark green bg
-        detailsLink: '#',
-        codeLink: '#',
+        detailsLink: null,
+        codeLink: null,
     },
     {
         title: 'Facial Emotion Detection',
@@ -55,7 +55,7 @@ const projectsData = [
         tech: ['Python', 'TensorFlow', 'Keras', 'OpenCV', 'Streamlit'],
         icon: <ScanFace size={48} color="#fbbf24" />,
         color: '#451a03', // Dark orange/brown bg
-        detailsLink: '#',
+        detailsLink: 'https://drive.google.com/file/d/1aSQpw_n-_hgnOkzNFoxxz2YH7b6fTLub/view?usp=sharing',
         codeLink: 'https://github.com/Aryawwijaya/Skripsi_Arya-Wahyu-Wijaya',
     },
 ];
@@ -121,12 +121,16 @@ const Projects = () => {
                                     ))}
                                 </div>
                                 <div className="project-actions">
-                                    <a href={project.detailsLink} target="_blank" rel="noopener noreferrer" className="project-btn">
-                                        <ExternalLink size={16} /> View Details
-                                    </a>
-                                    <a href={project.codeLink} target="_blank" rel="noopener noreferrer" className="project-btn-outline">
-                                        <Code size={16} /> Code
-                                    </a>
+                                    {project.detailsLink && project.detailsLink !== '#' && (
+                                        <a href={project.detailsLink} target="_blank" rel="noopener noreferrer" className="project-btn">
+                                            <ExternalLink size={16} /> View Details
+                                        </a>
+                                    )}
+                                    {project.codeLink && project.codeLink !== '#' && (
+                                        <a href={project.codeLink} target="_blank" rel="noopener noreferrer" className="project-btn-outline">
+                                            <Code size={16} /> Code
+                                        </a>
+                                    )}
                                 </div>
                             </div>
                         </TiltCard>

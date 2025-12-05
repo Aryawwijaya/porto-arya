@@ -93,6 +93,19 @@ const Experience = () => {
 
                         <TiltCard className="experience-card exp-card">
                             <div className="experience-card-header">
+                                <h4 className="experience-role">System Analyst</h4>
+                                <span className="experience-date">09/2024 - 12/2024</span>
+                            </div>
+                            <p className="experience-company">PT. Rasmafish</p>
+                            <ul className="experience-list exp-list">
+                                <li>Analyzed business requirements and translated them into clear functional specifications for the RasmaFish company profile website.</li>
+                                <li>Coordinated with designers and developers to ensure system features, content structure, and workflow aligned with stakeholder needs.</li>
+                                <li>Evaluated system performance and user experience, providing recommendations to improve usability, efficiency, and information flow.</li>
+                            </ul>
+                        </TiltCard>
+
+                        <TiltCard className="experience-card exp-card">
+                            <div className="experience-card-header">
                                 <h4 className="experience-role">Trainee</h4>
                                 <span className="experience-date">07/2019 – 01/2020</span>
                             </div>

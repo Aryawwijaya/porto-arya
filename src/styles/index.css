@@ -248,17 +248,17 @@ button {
   padding: 0.8rem 2rem;
   height: 50px;
   border-radius: 50px;
-  background-color: transparent;
-  border: 1px solid var(--text-color);
+  background-color: var(--bg-color);
   color: var(--text-color);
   font-weight: 600;
   font-size: 1rem;
+  border: 1px solid var(--text-color);
   min-width: 160px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: background-color 0.2s ease;
+  transition: transform 0.2s ease;
 }
 
 .hero-btn-secondary:hover {
