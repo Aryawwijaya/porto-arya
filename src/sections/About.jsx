@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import profileImg from '../assets/ai2.jpg';
+import profileImg from '../assets/P2.remini.jpg';
 import TiltCard from '../components/TiltCard';
 import BackgroundBlob from '../components/BackgroundBlob';
 
